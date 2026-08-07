@@ -34,7 +34,7 @@ function App() {
     <div className="App">
       <h1>Progress Bar</h1>
       {bars.map((bar) => (
-        <ProgressBar key={bar} progress={bar} />
+        <ProgressBar key={bar} progress={bar}/>
       ))}
     </div>
   );
