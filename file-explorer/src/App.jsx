@@ -80,8 +80,7 @@ function App() {
       <h2>File/Folder Explorer</h2>
       <List list={data} addNodeToList={addNodeToList} deleteNodeFromList={deleteNodeFromList}/>
 
-    </div>
-    
+    </div> 
   );
 }
 
